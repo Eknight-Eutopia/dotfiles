@@ -1,0 +1,15 @@
+2026-01-22 19:03:08,909 __main__ INFO:210 Creating player manager
+2026-01-22 19:03:08,913 __main__ INFO:56 Starting main loop
+2026-01-22 19:07:45,059 __main__ INFO:156 Player has appeared: mpv
+2026-01-22 19:07:45,059 __main__ INFO:60 Initialize new player: mpv
+2026-01-22 19:07:46,003 __main__ DEBUG:120 Metadata changed for player mpv
+2026-01-22 19:07:46,004 __main__ DEBUG:95 Getting first playing player from 1 players
+2026-01-22 19:07:46,004 __main__ DEBUG:71 Writing output:   2026-01-20 14-37-49.mp4
+2026-01-22 19:07:46,004 __main__ DEBUG:120 Metadata changed for player mpv
+2026-01-22 19:07:46,004 __main__ DEBUG:95 Getting first playing player from 1 players
+2026-01-22 19:07:46,004 __main__ DEBUG:71 Writing output:   2026-01-20 14-37-49.mp4
+2026-01-22 19:07:49,009 __main__ DEBUG:88 Playback status changed for player mpv: 1
+2026-01-22 19:07:49,009 __main__ DEBUG:120 Metadata changed for player mpv
+2026-01-22 19:07:49,009 __main__ DEBUG:95 Getting first playing player from 1 players
+2026-01-22 19:07:49,009 __main__ DEBUG:71 Writing output:   2026-01-20 14-37-49.mp4
+2026-01-22 19:08:04,133 __main__ INFO:20 Received signal to stop, exiting
